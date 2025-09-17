@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "pyautogui\__init__.py", line 172, in wrapper
+  File "pyautogui\__init__.py", line 204, in locateCenterOnScreen
+  File "pyscreeze\__init__.py", line 447, in locateCenterOnScreen
+  File "pyscreeze\__init__.py", line 405, in locateOnScreen
+  File "pyscreeze\__init__.py", line 383, in locate
+  File "pyscreeze\__init__.py", line 257, in _locateAll_opencv
+pyscreeze.ImageNotFoundException: Could not locate the image (highest confidence = 0.624)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "test.py", line 37, in <module>
+  File "pyautogui\__init__.py", line 174, in wrapper
+pyautogui.ImageNotFoundException
